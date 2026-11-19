@@ -1,0 +1,130 @@
+@font-face {
+  font-family: ViceCond;
+  src: url('../assets/fontes/headline.woff') format('woff');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: ViceScript;
+  src: url('../assets/fontes/signature.woff') format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #121114;
+  --panel: #1b191e;
+  --paper: #fff5e5;
+  --pink: #ff90a5;
+  --aqua: #96e4d3;
+  --quiet: #b9b1b7;
+  --line: #363138;
+  --mono: 'Courier New',monospace;
+  --nav-h: 70px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-h);
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: Arial,Helvetica,sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+
+button,a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,a:focus-visible {
+  outline: 3px solid var(--aqua);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.shell,.nav-inner {
+  width: min(88%,1440px);
+  margin-inline: auto;
+}
+
+.skip {
+  position: fixed;
+  top: 4px;
+  left: 4px;
+  transform: translateY(-160%);
+  z-index: 40;
+  padding: 12px 20px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+ul.dest-grid,
+ul.gallery-grid,
+:where(ol).stations {
+  padding: 0;
+  list-style: none;
+  margin-block: 0;
+}
+
+figure.lightbox {
+  margin: 0;
+}

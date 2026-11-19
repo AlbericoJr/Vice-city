@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141316">
+  <meta name="description"
+    content="Sintonize a Vice FM e percorra um guia visual interativo de Leonida, inspirado em GTA VI.">
+  <title>Vice City After Hours — Vice FM</title>
+  <link rel="icon" href="assets/imagens/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="assets/fontes/headline.woff" crossorigin>
+  <link rel="preload" as="font" type="font/woff" href="assets/fontes/signature.woff" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/responsivo.css">
+  <script defer src="vendor/lucide/lucide.min.js"></script>
+  <script defer src="js/conteudo.js"></script>
+  <script defer src="js/utilitarios.js"></script>
+  <script defer src="js/navegacao.js"></script>
+  <script defer src="js/galeria.js"></script>
+  <script defer src="js/radio.js"></script>
+</head>
+
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-head">
+    <div class="nav-inner">
+      <a class="brand" href="#inicio" aria-label="Vice FM, início">
+        <i data-lucide="radio" aria-hidden="true" class="brand-icon"></i>
+        <span>VICE<span class="brand-fm">FM</span></span>
+      </a>
+      <nav id="main-nav" aria-label="Principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#destinos">Destinos</a>
+        <a href="#radio">Rádio</a>
+        <a href="#galeria">Galeria</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="sound-toggle" data-toggle-audio aria-pressed="false" type="button">
+          <i data-lucide="volume-x" aria-hidden="true"></i>
+          <span>Som desligado</span>
+        </button>
+        <button class="menu-toggle icon-btn" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menu"
+          type="button">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div class="page-progress" aria-hidden="true"></div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-motion" aria-hidden="true">
+        <picture class="hero-art">
+          <img src="assets/imagens/ocean-drive.webp" alt="" fetchpriority="high" width="1942" height="809">
+        </picture>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-main shell">
+        <header class="hero-copy">
+          <div class="kicker hero-label"><span class="signal-bars"
+              aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>98.6 FM <span class="divider"></span> ESTAÇÃO
+            DE LEONIDA</div>
+          <h1 id="hero-title"><span class="hero-block">VICE CITY</span><span class="hero-script">After Hours</span></h1>
+          <p>Um guia visual inspirado em GTA VI. Sintonize a rádio e descubra Leonida do asfalto ao litoral.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#destinos">Explorar destinos <i data-lucide="arrow-down"
+                aria-hidden="true"></i></a>
+            <button class="hero-play" data-toggle-audio aria-pressed="false" type="button">
+              <span class="round-play"><i data-lucide="play" aria-hidden="true"></i></span>
+              <span>Ouvir a rádio</span>
+            </button>
+          </div>
+        </header>
+      </div>
+      <div class="hero-foot shell">
+        <div class="scene-place" aria-live="polite">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span id="scene-name">Ocean Drive, Vice City</span>
+        </div>
+        <div class="scene-controls">
+          <span class="scene-counter"><b id="scene-index">01</b><i></i>03</span>
+          <button class="icon-btn" id="scene-prev" aria-label="Paisagem anterior" type="button">
+            <i data-lucide="chevron-left" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn" id="scene-next" aria-label="Próxima paisagem" type="button">
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="dest-section shell section" id="destinos" aria-labelledby="dest-title">
+      <header class="section-title">
+        <div>
+          <div class="kicker"><span class="dash"></span> GUIA DE CAMPO</div>
+          <h2 id="dest-title">Explore Leonida<span>.</span></h2>
+        </div>
+        <span class="index-label"><b>03</b> DESTINOS</span>
+      </header>
+      <ul class="dest-grid" aria-label="Destinos de Leonida">
+        <li>
+          <button class="dest-card" data-dest="0" aria-label="Explorar Vice City" type="button" aria-haspopup="dialog"
+            aria-controls="detail-dialog">
+            <img loading="lazy" src="assets/imagens/art-deco-sm.webp" alt="Fachada art déco iluminada por néon rosa">
+            <span class="card-number">01 / 03</span>
+            <span class="card-desc"><small>METRÓPOLE</small><strong>Vice City</strong></span>
+            <span class="card-open"><i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="dest-card" data-dest="1" aria-label="Explorar Leonida Keys" type="button"
+            aria-haspopup="dialog" aria-controls="detail-dialog">
+            <img loading="lazy" src="assets/imagens/leonida-keys-sm.webp"
+              alt="Casas sobre o mar turquesa entre as ilhas">
+            <span class="card-number">02 / 03</span>
+            <span class="card-desc"><small>ARQUIPÉLAGO</small><strong>Leonida Keys</strong></span>
+            <span class="card-open"><i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button class="dest-card" data-dest="2" aria-label="Explorar Grassrivers" type="button" aria-haspopup="dialog"
+            aria-controls="detail-dialog">
+            <img loading="lazy" src="assets/imagens/grassrivers-sm.webp"
+              alt="Jacaré entre raízes na água do pântano ao entardecer">
+            <span class="card-number">03 / 03</span>
+            <span class="card-desc"><small>PÂNTANO</small><strong>Grassrivers</strong></span>
+            <span class="card-open"><i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+          </button>
+        </li>
+      </ul>
+    </section>
+    <section class="radio-section section" id="radio" aria-labelledby="radio-title">
+      <div class="shell radio-grid">
+        <div class="radio-intro">
+          <div class="kicker"><span class="dash"></span> NA FREQUÊNCIA</div>
+          <h2 id="radio-title">Vice FM<span>.</span></h2>
+          <p>Escolha a trilha para a viagem. A música acompanha você enquanto explora o guia.</p>
+          <ol class="stations" aria-label="Escolher faixa">
+            <li>
+              <button data-track="0" aria-pressed="true" type="button"><span>01</span> Neon na pista <i
+                  data-lucide="audio-lines" aria-hidden="true"></i></button>
+            </li>
+            <li>
+              <button data-track="1" aria-pressed="false" type="button"><span>02</span> Maré baixa <i
+                  data-lucide="audio-lines" aria-hidden="true"></i></button>
+            </li>
+            <li>
+              <button data-track="2" aria-pressed="false" type="button"><span>03</span> Asfalto quente <i
+                  data-lucide="audio-lines" aria-hidden="true"></i></button>
+            </li>
+          </ol>
+        </div>
+        <div class="receiver">
+          <div class="receiver-head">
+            <span><i data-lucide="radio" aria-hidden="true"></i> VICE FM</span>
+            <output class="receiver-led" id="receiver-led">EM ESPERA</output>
+          </div>
+          <div class="receiver-screen">
+            <div class="frequency">
+              <b>98.6</b>
+              <span>MHz<br>STEREO</span>
+            </div>
+            <div class="tuner" aria-hidden="true">
+              <i></i>
+            </div>
+            <div class="tuner-numbers" aria-hidden="true">
+              <span>88</span>
+              <span>92</span>
+              <span>96</span>
+              <span>100</span>
+              <span>104</span>
+              <span>108</span>
+            </div>
+          </div>
+          <div class="receiver-bottom">
+            <div>
+              <small>FAIXA SELECIONADA</small>
+              <strong id="track-title" aria-live="polite">Neon na pista</strong>
+            </div>
+            <div class="transport">
+              <button class="icon-btn main-play" data-toggle-audio aria-label="Reproduzir faixa" aria-pressed="false"
+                type="button">
+                <i data-lucide="play" aria-hidden="true"></i>
+              </button>
+              <button class="icon-btn" id="next-track" aria-label="Próxima faixa" type="button">
+                <i data-lucide="skip-forward" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="shell section gallery-section" id="galeria" aria-labelledby="gallery-title">
+      <header class="section-title">
+        <div>
+          <div class="kicker"><span class="dash"></span> ARQUIVO VISUAL</div>
+          <h2 id="gallery-title">Cartões-postais<span>.</span></h2>
+        </div>
+        <button class="text-action" data-gallery="0" type="button" aria-haspopup="dialog"
+          aria-controls="gallery-dialog">Ver as 5 imagens <i data-lucide="arrow-up-right"
+            aria-hidden="true"></i></button>
+      </header>
+      <ul class="gallery-grid" aria-label="Prévia da galeria">
+        <li>
+          <button class="gallery-card" data-gallery="0" aria-label="Ampliar Última luz em Ocean Drive" type="button"
+            aria-haspopup="dialog" aria-controls="gallery-dialog">
+            <img src="assets/imagens/ocean-drive-sm.webp" alt="Carro esportivo à luz do pôr do sol em Ocean Drive"
+              loading="lazy">
+            <span>Última luz em Ocean Drive</span>
+            <i><i data-lucide="maximize" aria-hidden="true"></i></i>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-card" data-gallery="1" aria-label="Ampliar Posto de praia" type="button"
+            aria-haspopup="dialog" aria-controls="gallery-dialog">
+            <img src="assets/imagens/posto-praia-sm.webp" alt="Posto salva-vidas rosa e turquesa junto à praia"
+              loading="lazy">
+            <span>Posto de praia</span>
+            <i><i data-lucide="maximize" aria-hidden="true"></i></i>
+          </button>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer">
+      <a class="brand" href="#inicio" aria-label="Vice FM, voltar ao início">
+        <i data-lucide="radio" aria-hidden="true" class="brand-icon"></i>
+        <span>VICE<span class="brand-fm">FM</span></span>
+      </a>
+      <p>Projeto de fã inspirado em GTA VI. Sem afiliação com a Rockstar Games.</p>
+      <a class="back-top" href="#inicio">Voltar ao topo <i data-lucide="arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+  <dialog id="detail-dialog" aria-labelledby="detail-title">
+    <article class="modal-frame">
+      <button class="icon-btn close" data-close aria-label="Fechar destino" type="button">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+      <img class="detail-img" id="detail-img" alt="" src="assets/imagens/art-deco.webp" loading="lazy">
+      <div class="detail-copy">
+        <div class="kicker" id="detail-kind"></div>
+        <h2 id="detail-title"></h2>
+        <p id="detail-text"></p>
+        <div class="field-note">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <div>
+            <small>OLHE DE PERTO</small>
+            <span id="detail-tip"></span>
+          </div>
+        </div>
+        <button class="text-action" id="next-dest" type="button">Próximo destino <i data-lucide="arrow-right"
+            aria-hidden="true"></i></button>
+      </div>
+    </article>
+  </dialog>
+  <dialog id="gallery-dialog" aria-labelledby="lightbox-title">
+    <figure class="lightbox">
+      <button class="icon-btn close" data-close aria-label="Fechar galeria" type="button">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+      <img id="lightbox-img" alt="" src="assets/imagens/ocean-drive.webp" loading="lazy">
+      <figcaption class="lightbox-foot">
+        <div>
+          <small id="gallery-count"></small>
+          <h2 id="lightbox-title"></h2>
+        </div>
+        <div class="transport">
+          <button class="icon-btn" id="lightbox-prev" aria-label="Imagem anterior" type="button">
+            <i data-lucide="chevron-left" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn" id="lightbox-next" aria-label="Próxima imagem" type="button">
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </figcaption>
+    </figure>
+  </dialog>
+  <audio id="audio" preload="none" loop></audio>
+  <div id="announcement" class="sr-only" role="status"></div>
+</body>
+
+</html>
